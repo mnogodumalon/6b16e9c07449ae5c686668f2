@@ -1,0 +1,22 @@
+{
+  "pages": {
+    "en": {
+      "Absagen": "Decline",
+      "Alle Anfragen sind bearbeitet — lege neue freie Termine an.": "All requests processed — create new available appointments.",
+      "Alle Anfragen sind bearbeitet — {0} frei in den nächsten 7 Tagen.": "All requests processed — {0} available in the next 7 days.",
+      "Angefragt": "Requested",
+      "Bestätigen": "Confirm",
+      "Buchung bestätigen": "Confirm booking",
+      "Freie Termine (7 Tage)": "Available appointments (7 days)",
+      "Freie Termine anlegen": "Create available appointments",
+      "Freie Termine nächste Woche": "Available appointments next week",
+      "Keine freien Termine in den nächsten 7 Tagen.": "No available appointments in the next 7 days.",
+      "Keine offenen Anfragen — nächster freier Termin: {0}": "No open requests — next available appointment: {0}",
+      "Keine offenen Anfragen.": "No open requests.",
+      "Selbstzahler": "Self-pay",
+      "Zu bestätigen": "To confirm",
+      "{0} warten auf deine Bestätigung.": "{0} awaiting your confirmation."
+    }
+  },
+  "v": 1
+}
